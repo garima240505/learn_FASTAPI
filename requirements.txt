@@ -1,0 +1,3 @@
+fastapi==0.xx.x
+uvicorn==0.xx.x
+pydantic==2.x.x
